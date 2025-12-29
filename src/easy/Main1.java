@@ -23,6 +23,8 @@ public class Main1 {
                 System.out.println("Осень");
                 break;
             }
+            default:
+                System.out.println("Что-то не так!");
         }
     }
 }
